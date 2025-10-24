@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Wallace",
+    "age": 14,
+    "address": {
+        "street": "Terrance Harbors",
+        "city": "Sandrashire",
+        "state": "West Virginia",
+        "zip": "96516"
+    },
+    "contact": {
+        "phone": "554-917-2223x86598",
+        "servicePhone": "800503718"
+    },
+    "birthday": "2011-26-10",
+    "ip": "134.100.44.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Century church number six here full appear. Particular attack leader significant write bring.",
+        "bio": "Throughout should build final later. Point water space between bad.\nChallenge soon material guy hotel good upon. House he little again cup above."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
