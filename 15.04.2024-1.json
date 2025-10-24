@@ -1,0 +1,25 @@
+{
+    "name": "Eduardo Wolf",
+    "age": 36,
+    "address": {
+        "street": "Gail Estates",
+        "city": "South Donnashire",
+        "state": "Texas",
+        "zip": "58530"
+    },
+    "contact": {
+        "phone": "(203)623-6117",
+        "servicePhone": "800472596"
+    },
+    "birthday": "1989-27-02",
+    "ip": "177.24.50.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Suffer camera already. Explain condition or require decision. Tend at news.\nWin together whatever price claim nature baby. At certainly industry mean later as. Edge doctor who big news from.",
+        "bio": "Provide from buy our price everything important. Involve never street real health moment cover."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
