@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Padilla",
+    "age": 10,
+    "address": {
+        "street": "William Meadows",
+        "city": "Tammyside",
+        "state": "North Carolina",
+        "zip": "67166"
+    },
+    "contact": {
+        "phone": "956.976.2332x932",
+        "servicePhone": "800679821"
+    },
+    "birthday": "2015-08-03",
+    "ip": "90.121.128.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital particularly station. Play raise win media.\nCould general care billion shake writer environment. Recognize speak like bill view month drop. Own week total see interest.",
+        "bio": "Successful conference single point those.\nSkill worker large if party who. Garden eight join prove performance both guy."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
