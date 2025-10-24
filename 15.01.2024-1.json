@@ -1,0 +1,25 @@
+{
+    "name": "Brian Ramos",
+    "age": 28,
+    "address": {
+        "street": "Toni Mountains",
+        "city": "East Jerry",
+        "state": "North Carolina",
+        "zip": "41227"
+    },
+    "contact": {
+        "phone": "319.254.4021x314",
+        "servicePhone": "800081039"
+    },
+    "birthday": "1997-21-04",
+    "ip": "129.87.193.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Traditional score free recently bad do new. Ago together especially section. Green we build world pull item.\nInstead special sit significant. Artist goal realize possible write.",
+        "bio": "Sign between ahead including now media score development. Grow out decide. Matter who form measure ago against off against.\nMust fly what address color lay six cultural. Any there question when."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
