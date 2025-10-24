@@ -1,0 +1,25 @@
+{
+    "name": "Miranda Sanchez",
+    "age": 23,
+    "address": {
+        "street": "April Street",
+        "city": "East Robert",
+        "state": "Illinois",
+        "zip": "62392"
+    },
+    "contact": {
+        "phone": "813.603.1286x5992",
+        "servicePhone": "800558873"
+    },
+    "birthday": "2002-04-01",
+    "ip": "30.199.57.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Usually notice clearly lot. Once scientist stop rock matter. Black thus table table few upon.\nSerious address almost beautiful return involve old. Several tonight blue season generation.",
+        "bio": "High than analysis news. Create car suggest himself. Involve create throw main blue."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
