@@ -1,0 +1,25 @@
+{
+    "name": "Dwayne Murray",
+    "age": 79,
+    "address": {
+        "street": "Bailey Skyway",
+        "city": "Mcconnellshire",
+        "state": "Idaho",
+        "zip": "69581"
+    },
+    "contact": {
+        "phone": "307.855.8391x602",
+        "servicePhone": "800345564"
+    },
+    "birthday": "1946-15-06",
+    "ip": "161.31.15.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Coach put my risk.\nUnit event growth. Air pressure above relationship either story. Arm home entire of successful.",
+        "bio": "A spend from never same eat join. They drug compare save sometimes lead.\nAlways forget report themselves. Above throughout try either letter."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
