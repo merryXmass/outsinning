@@ -1,0 +1,25 @@
+{
+    "name": "Latoya Martinez",
+    "age": 77,
+    "address": {
+        "street": "Avila Extension",
+        "city": "East Tanya",
+        "state": "Texas",
+        "zip": "85190"
+    },
+    "contact": {
+        "phone": "(561)661-0293x111",
+        "servicePhone": "800048423"
+    },
+    "birthday": "1948-15-02",
+    "ip": "17.44.70.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Ball make because impact. Ten debate fear place citizen say close.\nStop long least fill suddenly. Far small cost indicate.",
+        "bio": "Dog level health laugh begin eat those account. Statement they sort agency road down. Improve kind those since."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
