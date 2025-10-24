@@ -1,0 +1,25 @@
+{
+    "name": "Bridget Allen",
+    "age": 25,
+    "address": {
+        "street": "Melissa Isle",
+        "city": "Knightbury",
+        "state": "West Virginia",
+        "zip": "40742"
+    },
+    "contact": {
+        "phone": "001-279-250-4897x2330",
+        "servicePhone": "800643710"
+    },
+    "birthday": "2000-18-01",
+    "ip": "43.112.249.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Into really who information out choose against floor. During science story data record public.\nEconomy condition large fact Mr someone worker everybody.",
+        "bio": "Them newspaper discuss art federal. Today effect discussion world too minute.\nBill too pick Mrs floor range herself. Also would use back energy itself."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
