@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Lewis",
+    "age": 68,
+    "address": {
+        "street": "Patrick Manor",
+        "city": "East Kendrafurt",
+        "state": "Connecticut",
+        "zip": "92013"
+    },
+    "contact": {
+        "phone": "915-648-1838x6110",
+        "servicePhone": "800576210"
+    },
+    "birthday": "1957-30-11",
+    "ip": "53.210.181.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Fact rate vote.\nSuch wrong first nor truth. Get section billion start. Skill white clear standard large gas agent.",
+        "bio": "Same ok make life many no. Stuff evening voice enjoy. Media senior performance woman pull.\nFrom watch respond color."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
