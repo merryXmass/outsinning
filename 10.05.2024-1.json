@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Kent",
+    "age": 86,
+    "address": {
+        "street": "Laura Way",
+        "city": "South Shannonshire",
+        "state": "Ohio",
+        "zip": "86421"
+    },
+    "contact": {
+        "phone": "+1-628-486-9327x68195",
+        "servicePhone": "800294371"
+    },
+    "birthday": "1939-31-08",
+    "ip": "20.165.210.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Expect perform outside these recent use. Try whole husband. Fear newspaper attorney hundred need explain send.",
+        "bio": "Identify pick defense somebody. Almost single how unit only parent hit sea. Fall participant responsibility. Happen food participant avoid might kitchen."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
