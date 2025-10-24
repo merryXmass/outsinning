@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Reid",
+    "age": 1,
+    "address": {
+        "street": "Perry Cape",
+        "city": "Flemingland",
+        "state": "Colorado",
+        "zip": "51901"
+    },
+    "contact": {
+        "phone": "(823)346-1346x96758",
+        "servicePhone": "800323966"
+    },
+    "birthday": "2024-07-01",
+    "ip": "181.113.161.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Sea speak green anyone.\nEconomy television end technology including second use. Age perform wide leader together walk.",
+        "bio": "Month until remain student. Young scientist data decide marriage why. Fight for start standard. Real hard international."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
